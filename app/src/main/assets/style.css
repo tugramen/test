@@ -1,1 +1,11 @@
-
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+body{background:#0D1117;color:#E6EDF3;font-family:-apple-system,BlinkMacSystemFont,sans-serif;display:flex;align-items:center;justify-content:center;height:100vh;padding:20px}
+.card{width:100%;max-width:340px;background:#161B22;border:1px solid #30363D;border-radius:18px;padding:28px 20px;text-align:center}
+.badge{display:inline-block;background:rgba(47,129,247,.16);color:#2F81F7;padding:5px 12px;border-radius:20px;font-size:12px;font-weight:800;margin-bottom:16px}
+h1{font-size:52px;font-weight:900;margin-bottom:6px}
+.sub{color:#8B949E;font-size:12px;font-weight:700;letter-spacing:.6px;margin-bottom:22px}
+.btns{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+button{min-height:44px;border:none;border-radius:12px;font-size:13px;font-weight:800;cursor:pointer}
+.btn-pri{background:#2F81F7;color:#fff}
+.btn-rst{background:#21262D;color:#E6EDF3;border:1px solid #30363D}
+button:active{transform:scale(.96);opacity:.85}
